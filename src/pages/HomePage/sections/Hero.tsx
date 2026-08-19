@@ -10,27 +10,20 @@ export default function HeroSection(): React.JSX.Element {
     <div id="hero" data-section="hero">
         <SectionErrorBoundary name="hero">
               <HeroSplitMediaGrid
-          tag="Expert Virtual Assistant"
-          title="Your Administrative Partner in Excellence"
-          description="Seamless administrative support, marketing, bookkeeping, and bespoke wedding coordination. Let me manage the details so you can focus on the big picture."
-          primaryButton={{
+        tag="Expert Virtual Assistant"
+        title="Your Administrative Partner in Excellence"
+        description="Seamless administrative support, marketing, bookkeeping, and bespoke wedding coordination. Let me manage the details so you can focus on the big picture."
+        primaryButton={{
             text: "Get Started",
             href: "#contact",
           }}
-          secondaryButton={{
+        secondaryButton={{
             text: "Follow on Instagram",
             href: "https://instagram.com/a.n.a_virtual_assistant_",
           }}
-          items={[
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/young-attractive-emotional-girl-business-style-clothes-sitting-desk-laptop-phone-office-auditorium_78826-2412.jpg",
-            },
-            {
-              imageSrc: "https://images.pexels.com/photos/3873856/pexels-photo-3873856.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=3873856",
-            },
-          ]}
-          textAnimation="slide-up"
-        />
+        items={[{"imageSrc":"https://storage.googleapis.com/webild/users/user_3I8RKCD4KhsTedKd7w23rtisQwC/uploaded-1787147032310-rlb1ysc4.jpg"},{"imageSrc":"https://storage.googleapis.com/webild/users/user_3I8RKCD4KhsTedKd7w23rtisQwC/uploaded-1787147032309-hjah7da9.jpg"}]}
+        textAnimation="slide-up"
+      />
         </SectionErrorBoundary>
       </div>
   );
