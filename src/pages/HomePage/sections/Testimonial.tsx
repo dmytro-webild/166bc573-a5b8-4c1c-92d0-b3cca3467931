@@ -23,13 +23,13 @@ const testimonials = [
     name: "Elena P.",
     role: "Entrepreneur",
     quote: "Naomi is a diligent and conscientious worker. She is trustworthy and her friendly, charismatic manner makes her easy to work with. She is very capable and uses her initiative. I would gladly recommend her services.",
-    imageSrc: "http://img.b2bpic.net/free-photo/smiling-camera-with-crossed-arms-happy-confident-satisfied-expression-lateral-view_1194-632052.jpg"
+    imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-holding-book-close-up_23-2148396302.jpg"
   },
   {
     name: "David R.",
     role: "Consultant",
     quote: "Naomi is a force to be reckoned with. Her customer service is superb and she certainly gets the job done. I like the fact that I can call and message her anytime with my concerns or worries and she answers me promptly. She kept in touch throughout the whole process to a successful conclusion.",
-    imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-holding-book-close-up_23-2148396302.jpg"
+    imageSrc: "http://img.b2bpic.net/free-photo/smiling-camera-with-crossed-arms-happy-confident-satisfied-expression-lateral-view_1194-632052.jpg"
   },
   {
     name: "Lisa M.",
