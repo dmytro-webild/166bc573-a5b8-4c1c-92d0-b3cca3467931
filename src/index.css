@@ -5,15 +5,15 @@
 
 :root {
   /* @colorThemes/lightTheme/grayNavyBlue */
-  --background: #f5f5f5;
+  --background: #f8f5f0;
   --card: #ffffff;
   --foreground: #1c1c1c;
   --primary-cta: #1f514c;
   --primary-cta-text: #f5f5f5;
   --secondary-cta: #ffffff;
   --secondary-cta-text: #1c1c1c;
-  --accent: #159c49;
-  --background-accent: #a8e8ba;
+  --accent: #b87d63;
+  --background-accent: #e8dfd5;
 
   /* @layout/border-radius/rounded */
   --radius: 1rem;
