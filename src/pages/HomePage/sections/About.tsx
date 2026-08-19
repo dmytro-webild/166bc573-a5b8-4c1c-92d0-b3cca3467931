@@ -12,8 +12,8 @@ export default function AboutSection(): React.JSX.Element {
               <AboutTextSplit
           title="About ANA Virtual Assistant"
           descriptions={[
-            "My name is Naomi and I created A.N.A. virtual assistant business.",
-            "Beyond general admin, I have a deep passion for wedding coordination. Whether it's venue sourcing, vendor management, or itinerary preparation, I approach every project with meticulous attention to detail to ensure seamless execution.",
+            "My name is Naomi and I created A.N.A. virtual assistant business to give me freedom to be with my family more but also to help you to get that freedom. I take care of the boring and time consuming admin that allows you to put your efforts into growing your business and enjoying things that make you happy.",
+            "Beyond general admin, I have a deep passion for wedding coordination. Whether it's venue sourcing, vendor management, or itinerary preparation, I approach every project with meticulous attention to detail to ensure seamless execution. I love working with brides to bring their vision to life and ensure that they can enjoy the preparations for the big day instead of feeling stressed and overwhelmed.",
           ]}
           textAnimation="fade-blur"
         />
