@@ -21,7 +21,7 @@ export default function HeroSection(): React.JSX.Element {
             text: "Follow on Instagram",
             href: "https://www.instagram.com/a.n.a_virtual_assistant_/",
           }}
-        items={[{"imageSrc":"https://storage.googleapis.com/webild/users/user_3I8RKCD4KhsTedKd7w23rtisQwC/uploaded-1787147032307-n02xj7gr.jpg"},{"imageSrc":"https://storage.googleapis.com/webild/users/user_3I8RKCD4KhsTedKd7w23rtisQwC/uploaded-1787147032310-rlb1ysc4.jpg"}]}
+        items={[{"imageSrc":"https://storage.googleapis.com/webild/users/user_3I8RKCD4KhsTedKd7w23rtisQwC/uploaded-1787150578423-lmmnp6n3.png"},{"imageSrc":"https://images.pexels.com/photos/3873856/pexels-photo-3873856.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=3873856"}]}
         textAnimation="slide-up"
       />
         </SectionErrorBoundary>
