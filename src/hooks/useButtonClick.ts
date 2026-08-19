@@ -26,14 +26,10 @@ export const useButtonClick = (href?: string, onClick?: () => void) => {
       const isEmailOrPhone = /^(mailto:|tel:)/.test(href);
 
       if (isExternalLink) {
-        // preventDefault so an <a href="external"> doesn't ALSO navigate the
-        // current tab — the link opens only in a new tab.
-        e?.preventDefault();
-        window.open(
-          href.startsWith("www.") ? `https://${href}` : href,
-          "_blank",
-          "noopener,noreferrer"
-        );
+        // Let native browser link navigation handle external URLs with target="_blank"
+        // to avoid browser popup blockers blocking window.open()
+        onClick?.();
+        return;
       } else if (isEmailOrPhone) {
         // Let browser handle mailto:/tel: naturally
         onClick?.();
