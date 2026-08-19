@@ -18,7 +18,7 @@ export default function ContactSection(): React.JSX.Element {
           }}
           secondaryButton={{
             text: "Follow Instagram",
-            href: "https://instagram.com/a.n.a_virtual_assistant_",
+            href: "https://www.instagram.com/a.n.a_virtual_assistant_/",
           }}
           textAnimation="fade"
         />
