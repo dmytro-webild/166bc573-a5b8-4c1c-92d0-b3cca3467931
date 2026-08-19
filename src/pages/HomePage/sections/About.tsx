@@ -12,7 +12,7 @@ export default function AboutSection(): React.JSX.Element {
               <AboutTextSplit
           title="About ANA Virtual Assistant"
           descriptions={[
-            "I specialize in all things administrative. From data entry and invoicing to website building and social media management, I provide end-to-end support that lets you reclaim your time and focus on business growth.",
+            "My name is Naomi and I created A.N.A. virtual assistant business.",
             "Beyond general admin, I have a deep passion for wedding coordination. Whether it's venue sourcing, vendor management, or itinerary preparation, I approach every project with meticulous attention to detail to ensure seamless execution.",
           ]}
           textAnimation="fade-blur"
