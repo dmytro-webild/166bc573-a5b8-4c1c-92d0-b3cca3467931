@@ -42,7 +42,7 @@ export default function Layout() {
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarCentered
-      logo="A.N.A"
+      logo="https://storage.googleapis.com/webild/users/user_3I8RKCD4KhsTedKd7w23rtisQwC/uploaded-1787144926642-fln3rjoq.png"
       ctaButton={{
         text: "Book Now",
         href: "#contact",
