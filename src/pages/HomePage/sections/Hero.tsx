@@ -17,7 +17,7 @@ const secondaryButton = {
 const items = [
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3I8RKCD4KhsTedKd7w23rtisQwC/uploaded-1787150578423-lmmnp6n3.png",
-    className: "object-[25%_center]"
+    className: "object-[75%_center]"
   },
   {
     imageSrc: "https://picsum.photos/seed/430125287/1200/800"
