@@ -17,13 +17,13 @@ export default function TestimonialSection(): React.JSX.Element {
             {
               name: "Sarah J.",
               role: "CEO, GrowthCo",
-              quote: "ANA changed the way I work. The organization and marketing support have been invaluable.",
+              quote: "Naomi changed the way I work. The organization and marketing support have been invaluable.",
               imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-stylish-pretty-young-woman-look-professional-cross-hands-chest-smiling-confident-camera-wear-glasses-standing-near-reception-office-hall-discuss-business_197531-22165.jpg",
             },
             {
               name: "Michael D.",
               role: "Wedding Client",
-              quote: "We couldn't have managed our wedding without the dedicated support provided by ANA.",
+              quote: "We couldn't have managed our wedding without the dedicated support provided by Naomi.",
               imageSrc: "http://img.b2bpic.net/free-photo/black-businessman-happy-expression_1194-2547.jpg",
             },
             {
