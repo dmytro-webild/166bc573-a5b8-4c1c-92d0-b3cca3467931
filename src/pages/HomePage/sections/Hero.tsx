@@ -45,11 +45,11 @@ const HeroInline = () => {
         <div className="w-full md:w-1/2">
           <div className="flex flex-col items-center md:items-start gap-3">
             <div className="px-3 py-1 mb-1 text-sm card rounded w-fit">
-              <p>{"Expert Virtual Assistant"}</p>
+              <p>{"Freelance Virtual Assistant"}</p>
             </div>
 
             <TextAnimation
-              text={"Your Administrative Partner in Excellence"}
+              text={"Your extra pair of hands"}
               variant={"slide-up"}
               gradientText={true}
               tag="h1"
