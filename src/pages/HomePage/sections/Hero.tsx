@@ -19,7 +19,7 @@ export default function HeroSection(): React.JSX.Element {
           }}
         secondaryButton={{
             text: "Follow on Instagram",
-            href: "https://instagram.com/a.n.a_virtual_assistant_",
+            href: "https://www.instagram.com/a.n.a_virtual_assistant_/",
           }}
         items={[{"imageSrc":"https://storage.googleapis.com/webild/users/user_3I8RKCD4KhsTedKd7w23rtisQwC/uploaded-1787147032307-n02xj7gr.jpg"},{"imageSrc":"https://storage.googleapis.com/webild/users/user_3I8RKCD4KhsTedKd7w23rtisQwC/uploaded-1787147032310-rlb1ysc4.jpg"}]}
         textAnimation="slide-up"
