@@ -1,5 +1,5 @@
 import FooterSimple from '@/components/sections/footer/FooterSimple';
-import NavbarCentered from '@/components/ui/NavbarCentered';
+import CustomNavbar from '@/components/custom/CustomNavbar';
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 import SiteBackgroundSlot from "@/components/ui/SiteBackgroundSlot";
 import { Outlet } from 'react-router-dom';
@@ -37,7 +37,7 @@ export default function Layout() {
     <StyleProvider buttonVariant="bounce" siteBackground="noise" heroBackground="cornerGlow">
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
-        <NavbarCentered
+        <CustomNavbar
           logo="https://storage.googleapis.com/webild/users/user_3I8RKCD4KhsTedKd7w23rtisQwC/uploaded-1787144926642-fln3rjoq.png"
           ctaButton={{
             text: "Book Now",
