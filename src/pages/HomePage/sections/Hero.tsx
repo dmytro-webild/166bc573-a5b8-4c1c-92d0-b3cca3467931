@@ -26,7 +26,7 @@ export default function HeroSection(): React.JSX.Element {
               imageSrc: "http://img.b2bpic.net/free-photo/young-attractive-emotional-girl-business-style-clothes-sitting-desk-laptop-phone-office-auditorium_78826-2412.jpg",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/results-group-finance-account-success-analyst_1418-34.jpg",
+              imageSrc: "https://images.pexels.com/photos/3873856/pexels-photo-3873856.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=3873856",
             },
           ]}
           textAnimation="slide-up"
